@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Louis 👋
 
-<!--
-**louis-gpu/louis-gpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+MIS / IT Infrastructure / AI Application Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enterprise IT support and system maintenance
+- Network, server and information security
+- Python, AI, LLM and automation
+- Full-stack application development
+- Raspberry Pi, Arduino and IoT integration
+
+## Technical Skills
+
+- Windows / macOS / Linux
+- Python / JavaScript / C# / SQL
+- MySQL / MSSQL / PostgreSQL
+- Docker / Git / GitHub
+- Ollama / RAG / LLM / AI Agents
+- Fortinet / Cisco / TCP/IP
+
+## Current Focus
+
+I am currently building practical AI, automation and system integration projects.
