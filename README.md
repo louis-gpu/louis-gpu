@@ -22,3 +22,7 @@ MIS / IT Infrastructure / AI Application Engineer
 ## Current Focus
 
 I am currently building practical AI, automation and system integration projects.
+
+## Resume
+
+- [Download my resume (PDF)](./Louis-You-Resume.pdf)
